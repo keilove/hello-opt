@@ -1,0 +1,18 @@
+# Build directories and local settings
+build/
+cmake-build-*/
+.vscode/
+.pytest_cache/
+__pycache__/
+
+# Locally compiled CUDA examples
+/CUDA_Kernel_Samples/elementwise/add
+/CUDA_Kernel_Samples/example/cuda_info/main
+/CUDA_Kernel_Samples/example/hello_cuda/hello_cuda
+/hello-kernel/add_op/add
+/hello-kernel/max_op/max
+/hello-kernel/layernorm_op/layernorm_gpu
+/hello-kernel/RMSNorm_op/rmsnorm_cpu
+/hello-kernel/RMSNorm_op/rmsnorm_gpu
+/hello-kernel/softmax_op/softmax_cpu
+/hello-kernel/softmax_op/softmax_gpu
